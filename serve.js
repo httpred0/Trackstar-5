@@ -25,7 +25,9 @@ const TYPES = {
 http
   .createServer((req, res) => {
     const rel = decodeURIComponent(req.url.split('?')[0]);
-    const file = path.join(ROOT, rel === '/' ? 'index.html' : rel);
+    // Resolve a directory to its index.html, the way GitHub Pages does, so a
+    // link to /app/ behaves the same here as it does published.
+    const file = path.join(ROOT, rel.endsWith('/') ? rel + 'index.html' : rel);
     if (!file.startsWith(ROOT)) {
       res.writeHead(403).end('Forbidden');
       return;

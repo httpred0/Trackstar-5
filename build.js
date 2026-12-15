@@ -158,11 +158,15 @@ ${logic.trim().replace(/^/gm, '  ')}
 })();
 `;
 
-fs.writeFileSync(path.join(ROOT, 'index.html'), html, 'utf8');
+// The hero is published at /hero.html, not at /, so that the site's entry
+// point is the app. It stays at the repository root rather than moving into a
+// folder because every one of its links is root-relative ("./covers/...",
+// "./app.js"); a folder would break all of them.
+fs.writeFileSync(path.join(ROOT, 'hero.html'), html, 'utf8');
 fs.writeFileSync(path.join(ROOT, 'app.js'), app, 'utf8');
 
 console.log(
-  `index.html  ${html.length} bytes  (${hoverClass.size} hover rules, ` +
+  `hero.html   ${html.length} bytes  (${hoverClass.size} hover rules, ` +
     `${handlers.size} handlers: ${[...handlers].join(', ')})`
 );
 console.log(`app.js      ${app.length} bytes`);
