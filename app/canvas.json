@@ -1,0 +1,43 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2300,
+      "title": "Community Feed (v54 on the DS)",
+      "expand": "fill"
+    },
+    {
+      "file": "RateIt.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 900,
+      "title": "Rate it (v54 on the DS)",
+      "is_interactive": true
+    },
+    {
+      "file": "Album.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 2300,
+      "title": "Album page (v54 on the DS)",
+      "expand": "fill"
+    },
+    {
+      "file": "Home.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 3600,
+      "title": "Home 2.0 (on the DS)",
+      "expand": "fill"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

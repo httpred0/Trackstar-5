@@ -1,0 +1,213 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--color-orange:#ff5b00;--color-tan:#f2eee8;--color-black:#111010;--color-night:#0b0b0d;--color-white:#ffffff;--color-cream:#ede7df;--color-wrong:#d64545;--color-skip:#55514c;--surface-page:#f2eee8;--surface-card:#ffffff9e;--surface-raised:#ffffff;--surface-bar:#ffffff;--surface-well:#1110100d;--surface-well-hover:#11101014;--surface-hover:#1110100b;--surface-chip:#1110100a;--surface-tint:#ffffff80;--surface-tint-hover:#ffffffbf;--ink:#111010;--ink-body:#0c0c0c;--ink-2:#5c5650;--ink-3:#857d76;--line:#1110101a;--line-strong:#1110102e;--orange:#ff5b00;--on-orange:#ffffff;--wash-orange:#ff5b0014;--unread:#ff5b0012;--daily-wrong:#d64545;--daily-skip:#55514c;--daily-row:#ffffff8c;--daily-empty:#1110101a;--featured-from:#ff7a1a;--featured-to:#f0520c;--featured-glow:#ffc4788c;--featured-star:#ffe08a;--featured-ink:#c2410c;--glass-fill:#ffffff42;--glass-edge:#ffffff73;--glass-highlight:#ffffff99;--text-title:#111010;--text-body:#0c0c0c;--text-secondary:#5c5650;--text-tertiary:#857d76;--brand:#ff5b00;--on-brand:#ffffff;--border-hairline:#1110101a;--shadow-inset:inset 0 1px 0 #ffffff, inset 0 0 0 1px rgba(17,16,16,0.05);--shadow-xs:0 8px 18px -10px rgba(17,16,16,0.45);--shadow-sm:0 14px 26px -16px rgba(17,16,16,0.55);--shadow-md:0 12px 22px -12px rgba(17,16,16,0.6), 0 0 0 1px rgba(255,255,255,0.5);--shadow-lg:inset 0 0 0 1px rgba(17,16,16,0.06), 0 10px 30px -20px rgba(30,18,8,0.3);--shadow-xl:0 24px 44px -18px rgba(17,16,16,0.55);--shadow-2xl:0 20px 50px -18px rgba(17,16,16,0.35);--shadow-3xl:0 30px 70px -40px rgba(17,16,16,0.45);--shadow-glass:0 20px 40px -24px rgba(60,20,0,0.35);--shadow-accent:0 4px 10px -4px rgba(255,91,0,0.55);--space-0:0px;--space-4:4px;--space-6:6px;--space-8:8px;--space-10:10px;--space-12:12px;--space-14:14px;--space-16:16px;--space-20:20px;--space-24:24px;--space-32:32px;--space-40:40px;--space-48:48px;--space-56:56px;--space-64:64px;--radius-4:4px;--radius-6:6px;--radius-8:8px;--radius-10:10px;--radius-12:12px;--radius-14:14px;--radius-16:16px;--radius-18:18px;--radius-20:20px;--radius-24:24px;--radius-32:32px;--radius-full:9999px;--page-max:1280px;--page-inset:24px;--page-gutter:24px;--bar-height:52px;--bar-top:14px;--band-height:84px;--sticky-top:88px;--feed-max:1fr;--side-width:380px;--rail-width:240px;--phone-gutter:16px;--cover-review:132px;--cover-fan:122px;--avatar:36px;--font-sans:"paralucent", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;--text-display-extra-large:800 52px/1 var(--font-sans);--text-display-large:800 48px/1 var(--font-sans);--text-display-medium:800 42px/1 var(--font-sans);--text-display-small:800 36px/1.05 var(--font-sans);--text-display-extra-small:800 32px/1.05 var(--font-sans);--text-heading-extra-large:800 28px/1 var(--font-sans);--text-heading-large:800 24px/1.1 var(--font-sans);--text-heading-medium:800 22px/1.12 var(--font-sans);--text-heading-small:800 20px/1.1 var(--font-sans);--text-heading-extra-small:700 17px/1.3 var(--font-sans);--text-subheading-large:700 16px/1.3 var(--font-sans);--text-subheading-medium:500 15px/1.3 var(--font-sans);--text-subheading-small:500 14px/1.3 var(--font-sans);--text-body-large:400 16px/1.42 var(--font-sans);--text-body-medium:400 15px/1.5 var(--font-sans);--text-body-small:400 14px/1.3 var(--font-sans);--text-body-extra-small:500 13px/1.35 var(--font-sans);--text-label-large:600 14px/1.3 var(--font-sans);--text-label-medium:600 13px/1 var(--font-sans);--text-label-small:700 12px/1.2 var(--font-sans);--text-label-extra-small:600 11px/1.2 var(--font-sans);--text-caption-large:500 13px/1.3 var(--font-sans);--text-caption-medium:500 12px/1.3 var(--font-sans);--text-caption-small:500 11px/1.2 var(--font-sans);--text-overline-large:700 12px/1 var(--font-sans);--text-overline-small:700 11px/1.2 var(--font-sans);--text-quote-large:600 19px/1.4 var(--font-sans);--text-quote-medium:600 17px/1.42 var(--font-sans);--text-numeral-medium:800 17px/1 var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home 2.0</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/trackstar/components/bundle.css">
+<script src="ds/trackstar/components/bundle.js"></script>
+<!-- App shell: navigation, music and video. Added by apply-shell.js. -->
+<link data-ts-shell rel="stylesheet" href="./_shell/shell.css">
+<script data-ts-shell src="./_shell/media.js"></script>
+<script data-ts-shell src="./_shell/shell.js" defer></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#ff5b00}a:hover{color:#ff7a2e}
+</style>
+</helmet>
+<div data-theme="dark" class="dark" style="min-height: 100vh; background: var(--surface-page); color: var(--ink); font-family: var(--font-sans, system-ui, sans-serif); padding-bottom: 96px;">
+  <div style="padding: 14px max(24px, calc((100% - 1280px) / 2)) 0;">
+    <x-import component-from-global-scope="TrackStar.Navbar" active="home" places="{{places}}" notifications="{{three}}" user="{{me}}"></x-import>
+  </div>
+
+  <main style="max-width: 1180px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column;">
+
+    <section style="padding: 64px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center;">
+      <div style="display: flex; flex-direction: column; gap: 16px; min-width: 0;">
+        <x-import component-from-global-scope="TrackStar.Eyebrow">Featured episode</x-import>
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+          <h1 style="margin: 0; font-size: 52px; line-height: 1; font-weight: 800; letter-spacing: -.035em;">Jon Batiste</h1>
+          <p style="margin: 0; font-size: 13px; font-weight: 500; color: var(--ink-3);">Oct 19 · thirteen songs</p>
+        </div>
+        <p style="margin: 0; max-width: 26ch; font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -.01em; color: var(--ink-2);">Jon Batiste Teaches Us How to Properly Listen to Jazz</p>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 8px;">
+          <x-import component-from-global-scope="TrackStar.Button" variant="brand" size="lg">
+            <x-import component-from-global-scope="TrackStar.Icon" name="play" filled="{{yes}}" size="{{sixteen}}"></x-import>
+            Watch the episode
+          </x-import>
+          <a href="#songs" style="font-size: 15px; font-weight: 600; color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 2px;">Or play the songs</a>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 22px; min-width: 0;">
+        <img src="./assets/76d4f09c705123132666dca9c0e49f20.jpg" alt="Jon Batiste and the host in the episode" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block;">
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <x-import component-from-global-scope="TrackStar.Eyebrow">Also this month</x-import>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
+            <sc-for list="{{also}}" as="e" hint-placeholder-count="3">
+              <x-import component-from-global-scope="TrackStar.EpisodeTile" still="{{e.still}}" title="{{e.title}}" meta="{{e.meta}}"></x-import>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="songs" style="padding: 64px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 28px;">
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <x-import component-from-global-scope="TrackStar.Eyebrow">The songs</x-import>
+        <h2 style="margin: 0; font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em;">Every song featured in this episode</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px; align-items: start;">
+        <div style="display: flex; flex-direction: column; gap: 16px; min-width: 0;">
+          <div style="width: 300px; max-width: 100%;">
+            <x-import component-from-global-scope="TrackStar.RecordArt" title="Moonglow" src="./assets/a862ddeab1da34aa933a355597a61213.jpg"></x-import>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <b style="font-size: 28px; font-weight: 800; letter-spacing: -.02em;">Moonglow</b>
+            <span style="font-size: 15px; color: var(--ink-2);">Art Tatum</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <x-import component-from-global-scope="TrackStar.Button" variant="default">
+              <x-import component-from-global-scope="TrackStar.Icon" name="play" filled="{{yes}}" size="{{fourteen}}"></x-import>
+              Play preview
+            </x-import>
+            <x-import component-from-global-scope="TrackStar.Button" variant="outline">Rate the album</x-import>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+          <sc-for list="{{songs}}" as="s" hint-placeholder-count="12">
+            <x-import component-from-global-scope="TrackStar.TrackRow" n="{{s.n}}" title="{{s.title}}" artist="{{s.artist}}" src="{{s.src}}" colors="{{s.colors}}" current="{{s.current}}"></x-import>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: 64px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 24px;">
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <x-import component-from-global-scope="TrackStar.Eyebrow">Latest from the community</x-import>
+        <h2 style="margin: 0; font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em;">Reviews we're loving</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; align-items: start;">
+        <x-import component-from-global-scope="TrackStar.ReviewCard" person="{{cowbell}}" verb="reviewed" time="3w" record="{{hermit}}" score="{{nine}}" text="Hauntingly beautiful album start to finish. Something about the delicate vocals and heavy guitar works really well. They are doing something special and unique here." likes="{{four}}" replies="{{one}}"></x-import>
+        <x-import component-from-global-scope="TrackStar.ReviewCard" person="{{mtho}}" verb="reviewed" time="1mo" record="{{bulletin}}" score="{{ten}}" text="There's a deep well of sonic discovery to be had here. It's also out there on 5.1, and that is quite the experience!" likes="{{two}}" replies="{{zero}}"></x-import>
+      </div>
+      <div><x-import component-from-global-scope="TrackStar.Button" variant="outline">Open Community<x-import component-from-global-scope="TrackStar.Icon" name="arrow-right" size="{{fourteen}}"></x-import></x-import></div>
+    </section>
+
+    <section style="padding: 64px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 24px;">
+      <h2 style="margin: 0; font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em;">Recent Episodes</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px;">
+        <sc-for list="{{recent}}" as="e" hint-placeholder-count="3">
+          <x-import component-from-global-scope="TrackStar.EpisodeTile" still="{{e.still}}" title="{{e.title}}" meta="{{e.meta}}" cta="Watch"></x-import>
+        </sc-for>
+      </div>
+      <div><x-import component-from-global-scope="TrackStar.Button" variant="outline">See all 250 episodes<x-import component-from-global-scope="TrackStar.Icon" name="arrow-right" size="{{fourteen}}"></x-import></x-import></div>
+    </section>
+
+    <section style="padding: 64px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 24px;">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <x-import component-from-global-scope="TrackStar.Eyebrow">The community's chart</x-import>
+          <h2 style="margin: 0; font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em;">The Trackstar 100</h2>
+          <p style="margin: 0; font-size: 15px; color: var(--ink-2);">The 100 greatest albums decided by the Track Star community.</p>
+        </div>
+        <div style="display: flex; gap: 28px;">
+          <div style="display: flex; flex-direction: column;"><b style="font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums;">1,483</b><span style="font-size: 12px; color: var(--ink-3);">Raters</span></div>
+          <div style="display: flex; flex-direction: column;"><b style="font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums;">17,031</b><span style="font-size: 12px; color: var(--ink-3);">Ratings</span></div>
+        </div>
+      </div>
+      <x-import component-from-global-scope="TrackStar.Card" style="padding: 8px 16px; display: flex; flex-direction: column;">
+        <sc-for list="{{hundred}}" as="h" hint-placeholder-count="5">
+          <div style="display: grid; grid-template-columns: 32px 52px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line);">
+            <span style="font-size: 15px; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums;">{{h.rank}}</span>
+            <x-import component-from-global-scope="TrackStar.AlbumCover" title="{{h.title}}" src="{{h.src}}" colors="{{h.colors}}" size="{{fiftytwo}}"></x-import>
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+              <b style="font-size: 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{{h.title}}</b>
+              <span style="font-size: 13px; color: var(--ink-2);">{{h.artist}}</span>
+            </div>
+            <x-import component-from-global-scope="TrackStar.ScoreNumber" score="{{h.score}}"></x-import>
+          </div>
+        </sc-for>
+      </x-import>
+      <div><x-import component-from-global-scope="TrackStar.Button" variant="outline">Open the hundred<x-import component-from-global-scope="TrackStar.Icon" name="arrow-right" size="{{fourteen}}"></x-import></x-import></div>
+    </section>
+
+    <section style="padding: 64px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 24px;">
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <x-import component-from-global-scope="TrackStar.Eyebrow">Lists</x-import>
+        <h2 style="margin: 0; font-size: 36px; line-height: 1.05; font-weight: 800; letter-spacing: -.025em;">Community Lists</h2>
+        <p style="margin: 0; font-size: 15px; color: var(--ink-2);">Lists of the best songs and albums, created by the community.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; align-items: start;">
+        <x-import component-from-global-scope="TrackStar.ListCard" person="{{house}}" verb="made a list" time="1w" title="The Trackstar 100" count="{{hundredCount}}" covers="{{mosaicA}}" likes="{{eighteen}}"></x-import>
+        <x-import component-from-global-scope="TrackStar.ListCard" person="{{kemi}}" verb="made a list" time="44m" title="Loud, on the way to the gig" count="{{sixteen}}" covers="{{mosaicB}}" likes="{{eighteen}}"></x-import>
+      </div>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const art = {
+      moonglow: './assets/a862ddeab1da34aa933a355597a61213.jpg', beethoven: './assets/f0bb6c7fe22429ecc70985bed7406a30.jpg',
+      facile: './assets/d293773b1beee31a7bc34055518f7644.jpg', always: './assets/28edc77e714eaa3241b493a03de0730d.jpg',
+      diminuendo: './assets/3fdc2fac1cae65c26bfde3be70d4c299.jpg', blueSkies: './assets/60a8015fa273d182fe80e0e76b85eee4.jpg',
+      goingOn: './assets/9b4d0ee3dae35a8d86c09dfc210c65a0.jpg', judee: './assets/d197c55bf486d144389cb0afa19b5d69.jpg',
+      ghostTown: './assets/e84fc217e475ba67c1a996f39abab4d1.jpg', brandNew: './assets/37631a2fc042b42594a5e10c2a9ee7da.jpg',
+      detectives: './assets/19d97792121fdb05b79b20aa68d27e06.jpg'
+    };
+    const song = (n, title, artist, src, colors) => ({ n, title, artist, src, colors, current: n === 1 });
+    return {
+      yes: true, zero: 0, one: 1, two: 2, three: 3, four: 4, nine: 9.0, ten: 10.0, fourteen: 14, sixteen: 16, eighteen: 18, fiftytwo: 52, hundredCount: 100,
+      me: { name: 'Nadia Okonkwo', src: './assets/5f30fa813f3317b90eb3eeead44d8610.jpg' },
+      kemi: { name: 'Kemi Oyelaran', src: './assets/575f3907c7c8426034a8063c6d3df8da.jpg' },
+      house: { name: 'Track Star' },
+      cowbell: { name: 'MoreCowbell83' },
+      mtho: { name: 'mtho' },
+      places: [
+        { id: 'episodes', label: 'Episodes' },
+        { id: 'daily', label: 'Daily Track' },
+        { id: 'community', label: 'Community' }
+      ],
+      also: [
+        { still: './assets/575b31a9fef9b34cd11de7bbdcf4f770.jpg', title: "Testing Tom Morello's Music Knowledge", meta: 'Oct 21' },
+        { still: './assets/85236e29ea5db70420902be3ead2415b.jpg', title: "Testing LL Cool J's Music Knowledge", meta: 'Oct 16' },
+        { still: './assets/a114adb4b3f3ae9576a45145786f0ea7.jpg', title: "Testing Daniel Kaluuya's Music Knowledge", meta: 'Oct 9' }
+      ],
+      recent: [
+        { still: './assets/575b31a9fef9b34cd11de7bbdcf4f770.jpg', title: "Testing Tom Morello's Music Knowledge", meta: 'Oct 21' },
+        { still: './assets/85236e29ea5db70420902be3ead2415b.jpg', title: "Testing LL Cool J's Music Knowledge", meta: 'Oct 16' },
+        { still: './assets/a114adb4b3f3ae9576a45145786f0ea7.jpg', title: "Testing Daniel Kaluuya's Music Knowledge", meta: 'Oct 9' }
+      ],
+      songs: [
+        song(1, 'Moonglow', 'Art Tatum', art.moonglow), song(2, 'Beethoven Blues', 'Jon Batiste', art.beethoven),
+        song(3, 'Facile-Batiste', 'Jon Batiste', art.facile), song(4, 'Always Know', 'Jon Batiste', art.always),
+        song(5, 'Diminuendo in Blue (Live)', 'Duke Ellington', art.diminuendo), song(6, 'Blue Skies', 'Ella Fitzgerald', art.blueSkies),
+        song(7, 'In Walked Bud', 'Thelonious Monk', null, ['#2b3a55', '#1a2233']), song(8, 'You Go To My Head', 'Bud Powell', null, ['#6b4a2b', '#3a2817']),
+        song(9, 'In Walked Bud', 'Jon Batiste', null, ['#4a2d5c', '#2a1836']), song(10, 'Jelly Roll', 'Earl "Fatha" Hines', null, ['#5c5a2b', '#33321a']),
+        song(11, 'Redbeans', 'Jon Batiste', null, ['#7a2b2b', '#401616']), song(12, 'Blues for Basie', 'Oscar Peterson', null, ['#2b5c55', '#173330'])
+      ],
+      hermit: { title: 'Role Model Hermit', artist: 'mary in the junkyard', src: null, colors: ['#3d4a3a', '#1e251d'] },
+      bulletin: { title: 'The Soft Bulletin', artist: 'The Flaming Lips', year: 1999, src: null, colors: ['#5a3a6b', '#2a1b33'] },
+      hundred: [
+        { rank: 1, title: 'Revolver', artist: 'The Beatles', score: 9.1, src: null, colors: ['#e9e4d8', '#9a948a'] },
+        { rank: 2, title: 'The Dark Side of the Moon', artist: 'Pink Floyd', score: 9.1, src: null, colors: ['#1b1b1d', '#3a3a40'] },
+        { rank: 3, title: 'Disintegration', artist: 'The Cure', score: 9.1, src: null, colors: ['#3a3048', '#1d1824'] },
+        { rank: 4, title: 'Yankee Hotel Foxtrot', artist: 'Wilco', score: 9.1, src: null, colors: ['#b7a37a', '#6b5d42'] },
+        { rank: 5, title: "What's Going On", artist: 'Marvin Gaye', score: 9.0, src: art.goingOn }
+      ],
+      mosaicA: [{ title: 'Revolver', colors: ['#e9e4d8', '#9a948a'] }, { title: 'The Dark Side of the Moon', colors: ['#1b1b1d', '#3a3a40'] }, { title: 'Disintegration', colors: ['#3a3048', '#1d1824'] }, { title: "What's Going On", src: art.goingOn }],
+      mosaicB: [{ title: 'Down Where the Valley Are Low', src: art.judee }, { title: 'Ghost Town', src: art.ghostTown }, { title: "Okay I Believe You, But My Tommy Gun Don't", src: art.brandNew }, { title: 'Watching the Detectives', src: art.detectives }]
+    };
+  }
+}
+</script>
+</body>
+</html>
